@@ -10,7 +10,7 @@ A small lab repo for experimenting with **Latch** (security-first agent runtime 
 - `docs/` — notes/specs
 - `src/` — code
 - `scripts/` — utility scripts
-- `.github/workflows/` — CI workflows
+- `.github/workflows/` — CI workflows (pending app permission)
 
 ## Status
 Bootstrapped repo structure. More coming.
