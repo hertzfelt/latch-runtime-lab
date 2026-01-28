@@ -59,6 +59,7 @@ Escalations require explicit approval and can be time-bounded.
 - `docs/` — policy, architecture, decisions
   - `docs/THREAT_MODEL.md` — practical threat model
   - `docs/ESCALATION.md` — escalation and approval rules
+  - `docs/WEBHOOKS.md` — webhook posture + event handling
   - `docs/SECURITY.md` — operating constraints + public/private boundary
   - `docs/ARCHITECTURE.md` — trust boundaries + invariants
   - `docs/DECISIONS.md` — notable decisions and one-time exceptions
