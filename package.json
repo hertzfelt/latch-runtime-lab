@@ -1,0 +1,13 @@
+{
+  "name": "latch-runtime-lab",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Repo-scoped, auditable agent runtime experiments (Latch).",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
